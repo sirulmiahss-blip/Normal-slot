@@ -1,0 +1,2 @@
+# Normal-slot
+Only spin
